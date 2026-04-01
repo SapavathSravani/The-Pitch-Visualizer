@@ -1,0 +1,21 @@
+# ─────────────────────────────────────────────────────────
+# The Pitch Visualizer — Python Dependencies
+# Install: pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────
+
+# ── Text Segmentation ─────────────────────────────────────
+nltk>=3.8.1                   # Sentence tokenization
+
+# ── Web Framework (for Bonus web UI) ──────────────────────
+flask>=3.0.0                  # Web interface
+flask-cors>=4.0.0             # CORS support
+
+# ── HTTP / Utilities ──────────────────────────────────────
+requests>=2.31.0              # HTTP client (image download)
+
+# ── Image APIs (at least one key needed for real images) ──
+# openai>=1.0.0               # DALL-E 3 (uncomment if using OpenAI)
+# stability-sdk>=0.8.0        # Stability AI (uncomment if using Stability)
+
+# ── Optional extras ───────────────────────────────────────
+# Pillow>=10.0.0              # Image post-processing / resizing
